@@ -17,7 +17,6 @@ jobs:
         env:
           - {ROS_DISTRO: humble}
           - {ROS_DISTRO: jazzy}
-          - {ROS_DISTRO: kilted}
           - {ROS_DISTRO: lyrical}
           - {ROS_DISTRO: rolling}
     env:
